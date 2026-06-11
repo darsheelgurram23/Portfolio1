@@ -1,0 +1,271 @@
+/* ─────────────────────────────────────────────
+   DESIGN TOKENS
+   Dark fintech identity (near-black + white + AQUA
+   data accent + GOLD premium accent) — now styled
+   through the "Minimal" design system (typeui pull):
+   Inter / Open Sans / Inconsolata, 4/8px radii,
+   thin borders, restrained shadows, lots of
+   whitespace. Light-surface + indigo from Minimal
+   were intentionally NOT adopted (would break the
+   dark theme / reintroduce blue-purple).
+───────────────────────────────────────────── */
+:root {
+  --bg:         #0c0c09;   /* Minimal "primary" near-black */
+  --panel:      #131311;   /* alternating sections */
+  --card:       #161714;   /* cards */
+  --card-2:     #1c1d19;   /* caption / inner */
+  --line:       rgba(255, 255, 255, 0.10);
+  --line-2:     rgba(255, 255, 255, 0.18);
+
+  --text:       #f4f4f1;   /* Minimal "surface" — used as our text/white */
+  --muted:      #9a9b93;
+  --faint:      #6b6c64;
+
+  --aqua:       #18e0c8;    /* primary data accent */
+  --aqua-deep:  #0bb5a1;
+  --aqua-glow:  rgba(24, 224, 200, 0.24);
+  --gold:       #e3c06a;    /* premium accent */
+  --gold-deep:  #c79a3b;
+  --coral:      #ff6b81;    /* the heart */
+
+  --font:        Arial, Helvetica, sans-serif;
+  --font-disp:   'Montserrat', Arial, sans-serif;
+
+  /* Minimal scale: 4 / 8 / 12 / 16 / 24 / 32 */
+  --s1: 0.25rem; --s2: 0.5rem; --s3: 0.75rem; --s4: 1rem;
+  --s5: 1.5rem;  --s6: 2rem;  --s7: 3rem; --s8: 4.5rem; --s9: 6rem;
+
+  --r-sm: 4px;
+  --r-md: 8px;
+
+  --nav-h: 70px;
+  --maxw: 1120px;
+}
+
+/* ─────────────────────────────────────────────
+   RESET
+───────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; color-scheme: dark; }
+body {
+  font-family: var(--font);
+  background: var(--bg);
+  color: var(--text);
+  font-size: 1.0625rem;
+  font-weight: 400;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+h1, h2, h3 { font-family: var(--font-disp); letter-spacing: -0.01em; }
+a { color: inherit; text-decoration: none; }
+img { max-width: 100%; display: block; }
+ul { list-style: none; }
+[id] { scroll-margin-top: calc(var(--nav-h) + 16px); }
+
+/* ─────────────────────────────────────────────
+   LAYOUT
+───────────────────────────────────────────── */
+.wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 var(--s6); }
+
+/* ─────────────────────────────────────────────
+   NAV
+───────────────────────────────────────────── */
+.site-nav {
+  position: sticky; top: 0; z-index: 200;
+  height: var(--nav-h);
+  background: rgba(12, 12, 9, 0.82);
+  backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--line);
+  display: flex; align-items: center;
+}
+.site-nav .wrap { display: flex; align-items: center; gap: var(--s6); width: 100%; }
+.nav-links { display: flex; align-items: center; gap: var(--s6); }
+.nav-links a {
+  font-weight: 600; font-size: 1rem; color: var(--text);
+  transition: color 0.15s;
+}
+.nav-links a:hover { color: var(--aqua); }
+
+/* ─────────────────────────────────────────────
+   HERO
+───────────────────────────────────────────── */
+.hero { padding: var(--s9) 0 var(--s8); }
+.hero-title {
+  font-weight: 800;
+  font-size: clamp(2.1rem, 5vw, 3.6rem);
+  line-height: 1.12; color: var(--text);
+  max-width: 18ch; margin: 0 0 var(--s8);
+}
+.hero-title .name {
+  color: var(--aqua);
+  border-bottom: 3px solid var(--gold);
+  padding-bottom: 2px;
+}
+.heart { color: var(--coral); }
+
+.hero-photo { display: flex; justify-content: center; margin-bottom: var(--s7); }
+.avatar {
+  position: relative;
+  width: clamp(210px, 34vw, 300px);
+  aspect-ratio: 1; border-radius: 50%; overflow: hidden;
+  background: var(--card-2);
+  border: 3px solid var(--card-2);
+  box-shadow: 0 0 0 2px var(--aqua);
+}
+.avatar img { width: 100%; height: 100%; object-fit: cover; object-position: center 35%; position: relative; z-index: 1; }
+.avatar-mono {
+  position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+  font-family: var(--font-disp); font-weight: 800; font-size: 4.5rem; color: var(--aqua); z-index: 0;
+}
+
+.hero-about { max-width: 720px; }
+.hero-bio { font-size: 1.1rem; line-height: 1.7; color: var(--muted); margin-bottom: var(--s5); }
+.hero-bio strong { color: var(--text); font-weight: 600; }
+
+/* ─────────────────────────────────────────────
+   SECTION BASE
+───────────────────────────────────────────── */
+.section { padding: var(--s8) 0; }
+.section--dark { background: var(--bg); }
+.sec-title {
+  font-weight: 800; font-size: clamp(1.8rem, 3.6vw, 2.5rem);
+  color: var(--text); margin-bottom: var(--s4);
+}
+.sec-title--center { text-align: center; margin-bottom: var(--s7); }
+.sec-title--green { color: var(--aqua); }
+.sec-lead {
+  font-size: 1.1rem; color: var(--muted); max-width: 52ch;
+  margin-bottom: var(--s7); line-height: 1.6;
+}
+.sec-lead--dark { color: var(--muted); }
+
+/* ─────────────────────────────────────────────
+   FEATURED WORK
+───────────────────────────────────────────── */
+.featured-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--s6); }
+.feat-card {
+  border-radius: 0; overflow: hidden; background: var(--card);
+  border: 1px solid var(--line);
+}
+.feat-cover {
+  height: 144px; display: flex; align-items: center; justify-content: center;
+  background: linear-gradient(135deg, var(--c1), var(--c2));
+}
+.feat-glyph { font-size: 3.4rem; color: #06201c; opacity: 0.85; }
+.feat-cap { background: var(--card-2); padding: var(--s5) var(--s5) var(--s6); }
+.feat-name { font-weight: 700; font-size: 1.2rem; color: var(--text); margin-bottom: 0.2rem; }
+.feat-desc { font-size: 0.9rem; color: var(--muted); }
+
+/* ─────────────────────────────────────────────
+   PROJECTS GALLERY
+───────────────────────────────────────────── */
+.proj-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: var(--s5); }
+.proj-card {
+  border: 1px solid var(--line-2); border-radius: 0; background: var(--card);
+  padding: var(--s6) var(--s5); text-align: center;
+  display: flex; flex-direction: column; align-items: center; gap: var(--s2);
+}
+.proj-emoji { font-size: 2.2rem; line-height: 1; margin-bottom: 0.15rem; }
+.proj-title { font-weight: 700; font-size: 1.05rem; color: var(--text); }
+.proj-desc { font-size: 0.85rem; color: var(--muted); line-height: 1.45; }
+
+/* ─────────────────────────────────────────────
+   PROJECT YEAR TABS
+───────────────────────────────────────────── */
+.proj-tabs {
+  display: flex; gap: var(--s6);
+  border-bottom: 1px solid var(--line);
+  margin-bottom: var(--s7);
+}
+.proj-tab {
+  font-family: var(--font-disp); font-weight: 700; font-size: 1.05rem;
+  color: var(--muted); background: none; border: none; cursor: pointer;
+  padding: 0 0.1rem var(--s3); margin-bottom: -1px; position: relative;
+  transition: color 0.15s;
+}
+.proj-tab:hover { color: var(--text); }
+.proj-tab.is-active { color: var(--aqua); }
+.proj-tab.is-active::after {
+  content: ''; position: absolute; left: 0; right: 0; bottom: -1px;
+  height: 2px; background: var(--aqua);
+}
+.proj-tab:focus-visible { outline: 2px solid var(--aqua); outline-offset: 3px; border-radius: var(--r-sm); }
+.proj-panel[hidden] { display: none; }
+
+/* current-year work grid (image + glyph cards) */
+.work-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(258px, 1fr)); gap: var(--s6); }
+.feat-cover--img { height: 144px; padding: 0; overflow: hidden; }
+.feat-cover--img img { width: 100%; height: 100%; object-fit: cover; }
+
+/* ─────────────────────────────────────────────
+   DARK CARDS — Extras
+───────────────────────────────────────────── */
+.extras-grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s5); }
+.dark-card {
+  background: var(--card); border: 1px solid rgba(227, 192, 106, 0.35);
+  border-radius: 0; padding: var(--s6);
+}
+.dark-card-title { font-weight: 700; font-size: 1.2rem; color: var(--gold); margin-bottom: var(--s3); }
+.dark-card-desc { font-size: 0.95rem; color: var(--text); line-height: 1.65; margin-bottom: var(--s5); }
+.dark-list { display: flex; flex-direction: column; gap: var(--s3); }
+.dark-list li {
+  font-size: 0.95rem; color: var(--muted); padding-left: 1.1rem; position: relative;
+}
+.dark-list li::before { content: '•'; position: absolute; left: 0; color: var(--aqua); }
+
+/* ─────────────────────────────────────────────
+   MEDIA — wide dark cards
+───────────────────────────────────────────── */
+.media-grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s5); }
+.media-card {
+  background: var(--card); border-radius: 0; padding: var(--s5) var(--s6);
+  border: 1px solid var(--line);
+}
+.media-title { font-weight: 700; font-size: 1.1rem; color: var(--aqua); margin-bottom: 0.3rem; }
+.media-desc { font-size: 0.92rem; color: var(--text); line-height: 1.6; }
+.media-desc em { color: var(--faint); font-style: italic; font-size: 0.9em; }
+
+/* ─────────────────────────────────────────────
+   MY TRADES — screenshot gallery
+───────────────────────────────────────────── */
+.trades-grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s5); }
+.trade-shot {
+  display: block; overflow: hidden;
+  background: var(--card); border: 1px solid var(--line);
+}
+.trade-shot img { width: 100%; height: auto; display: block; }
+.trade-shot:focus-visible { outline: 2px solid var(--aqua); outline-offset: 3px; }
+.trades-note {
+  font-size: 1.02rem; color: var(--muted); line-height: 1.65;
+  margin-top: var(--s6);
+}
+.trades-note p { margin-bottom: var(--s4); }
+.trades-note p:last-child { margin-bottom: 0; }
+.trades-note strong { color: var(--text); font-weight: 700; }
+
+/* ─────────────────────────────────────────────
+   REDUCED MOTION
+───────────────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important; animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important; scroll-behavior: auto !important;
+  }
+}
+
+/* ─────────────────────────────────────────────
+   RESPONSIVE
+───────────────────────────────────────────── */
+@media (max-width: 900px) {
+  .featured-grid { grid-template-columns: 1fr; }
+  .extras-grid, .media-grid, .trades-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 680px) {
+  .site-nav .wrap { gap: var(--s4); }
+  .nav-links { gap: var(--s4); }
+  .nav-links a { font-size: 0.9rem; }
+}
+@media (max-width: 520px) {
+  .wrap { padding: 0 var(--s5); }
+}

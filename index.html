@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Darsheel G. Portfolio</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c0c09">
+  <meta name="description" content="Darsheel G. is a high school student at Morris County School of Technology who's into finance and builds projects with code.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ── NAV ────────────────────────────────── -->
+  <nav class="site-nav" role="navigation" aria-label="Main navigation">
+    <div class="wrap">
+      <ul class="nav-links">
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#extras">Extras</a></li>
+        <li><a href="#trades">Trades</a></li>
+        <li><a href="#media">Media</a></li>
+      </ul>
+    </div>
+  </nav>
+
+
+  <!-- ── HERO ───────────────────────────────── -->
+  <header class="hero" id="top" aria-label="Introduction">
+    <div class="wrap">
+      <h1 class="hero-title reveal">
+        I'm <span class="name">Darsheel.</span> I study computer science and have
+        an interest in finance.
+      </h1>
+
+      <div class="hero-photo reveal reveal-d1">
+        <div class="avatar">
+          <img src="avatar.jpeg" alt="Darsheel G."
+               onerror="this.style.display='none';this.closest('.avatar').classList.add('avatar--fallback');">
+          <span class="avatar-mono" aria-hidden="true">DG</span>
+        </div>
+      </div>
+
+      <div class="hero-about reveal reveal-d2">
+        <p class="hero-bio">
+          I'm 15 and I go to <strong>Morris County School of Technology</strong>.
+          I spend most of my time on <strong>finance</strong>, trying to figure out how
+          markets and trading actually work. <strong>Coding</strong> is how I build
+          projects around it.
+        </p>
+      </div>
+    </div>
+  </header>
+
+
+  <!-- ── FEATURED WORK ──────────────────────── -->
+  <section class="section section--dark" aria-label="Featured work">
+    <div class="wrap">
+      <h2 class="sec-title sec-title--center reveal">Featured Work</h2>
+
+      <div class="featured-grid reveal reveal-d1">
+
+        <!-- Arduino Robot -->
+        <article class="feat-card">
+          <a href="arduino2.png" target="_blank" rel="noopener">
+            <div class="feat-cover" style="--c1:#b8902f;--c2:#e6c878;">
+              <span class="feat-glyph" aria-hidden="true">🤖</span>
+            </div>
+            <div class="feat-cap">
+              <h3 class="feat-name">Arduino Robot</h3>
+              <p class="feat-desc">A robot I built from scratch, wiring, sensors, and the code to run it</p>
+            </div>
+          </a>
+        </article>
+
+        <!-- Final Project (CodeHS) -->
+        <article class="feat-card">
+          <a href="https://codehs.com/sandbox/id/final-project-vP0kvA" target="_blank" rel="noopener">
+            <div class="feat-cover" style="--c1:#0bb5a1;--c2:#18e0c8;">
+              <span class="feat-glyph" aria-hidden="true">🏆</span>
+            </div>
+            <div class="feat-cap">
+              <h3 class="feat-name">Final Project</h3>
+              <p class="feat-desc">My big end-of-year project on CodeHS</p>
+            </div>
+          </a>
+        </article>
+
+        <!-- Flashcards (CodeHS) -->
+        <article class="feat-card">
+          <a href="https://codehs.com/sandbox/id/flashcards-pKBxgy" target="_blank" rel="noopener">
+            <div class="feat-cover" style="--c1:#0e7c74;--c2:#19c2b0;">
+              <span class="feat-glyph" aria-hidden="true">🗂</span>
+            </div>
+            <div class="feat-cap">
+              <h3 class="feat-name">Flashcards</h3>
+              <p class="feat-desc">A study flashcards app I made in CodeHS</p>
+            </div>
+          </a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ── PROJECTS GALLERY ───────────────────── -->
+  <section class="section" id="projects" aria-label="Projects">
+    <div class="wrap">
+      <h2 class="sec-title reveal">My Projects</h2>
+      <p class="sec-lead reveal">
+        Stuff I've built. Pick a year, then click any project to open it.
+      </p>
+
+      <!-- Year tabs -->
+      <div class="proj-tabs reveal reveal-d1" role="tablist" aria-label="Projects by year">
+        <button class="proj-tab is-active" role="tab" id="tab-current"
+                aria-controls="panel-current" aria-selected="true">Current Year</button>
+        <button class="proj-tab" role="tab" id="tab-previous"
+                aria-controls="panel-previous" aria-selected="false" tabindex="-1">Previous Year</button>
+      </div>
+
+      <!-- CURRENT YEAR -->
+      <div class="proj-panel is-active reveal reveal-d2" id="panel-current"
+           role="tabpanel" aria-labelledby="tab-current">
+        <div class="work-grid">
+
+          <!-- Arduino robot -->
+          <article class="feat-card">
+            <a href="arduino2.png" target="_blank" rel="noopener">
+              <div class="feat-cover" style="--c1:#b8902f;--c2:#e6c878;">
+                <span class="feat-glyph" aria-hidden="true">🤖</span>
+              </div>
+              <div class="feat-cap">
+                <h3 class="feat-name">Arduino Robot</h3>
+                <p class="feat-desc">A robot I built from scratch, wiring, sensors, and the code behind it</p>
+              </div>
+            </a>
+          </article>
+
+          <!-- Flashcards (CodeHS) -->
+          <article class="feat-card">
+            <a href="https://codehs.com/sandbox/id/flashcards-pKBxgy" target="_blank" rel="noopener">
+              <div class="feat-cover" style="--c1:#0e7c74;--c2:#19c2b0;">
+                <span class="feat-glyph" aria-hidden="true">🗂</span>
+              </div>
+              <div class="feat-cap">
+                <h3 class="feat-name">Flashcards</h3>
+                <p class="feat-desc">A study flashcards app I made in CodeHS</p>
+              </div>
+            </a>
+          </article>
+
+          <!-- Sandbox Program (CodeHS) -->
+          <article class="feat-card">
+            <a href="https://codehs.com/sandbox/id/new-sandbox-program-hmw7wL?collaborate=-OojIJVPBOba0RsBp1K6" target="_blank" rel="noopener">
+              <div class="feat-cover" style="--c1:#b8902f;--c2:#e6c878;">
+                <span class="feat-glyph" aria-hidden="true">🧩</span>
+              </div>
+              <div class="feat-cap">
+                <h3 class="feat-name">Sandbox Program</h3>
+                <p class="feat-desc">A CodeHS sandbox I worked on with a partner</p>
+              </div>
+            </a>
+          </article>
+
+          <!-- Final Project (CodeHS) -->
+          <article class="feat-card">
+            <a href="https://codehs.com/sandbox/id/final-project-vP0kvA" target="_blank" rel="noopener">
+              <div class="feat-cover" style="--c1:#0bb5a1;--c2:#18e0c8;">
+                <span class="feat-glyph" aria-hidden="true">🏆</span>
+              </div>
+              <div class="feat-cap">
+                <h3 class="feat-name">Final Project</h3>
+                <p class="feat-desc">My big end-of-year project on CodeHS</p>
+              </div>
+            </a>
+          </article>
+
+        </div>
+      </div>
+
+      <!-- PREVIOUS YEAR -->
+      <div class="proj-panel reveal reveal-d2" id="panel-previous"
+           role="tabpanel" aria-labelledby="tab-previous" hidden>
+        <div class="proj-grid">
+
+          <a class="proj-card" href="https://editor.p5js.org/darshg/full/MNdLlMsmp" target="_blank" rel="noopener">
+            <span class="proj-emoji" aria-hidden="true">🫧</span>
+            <h3 class="proj-title">Bubble Lab</h3>
+            <p class="proj-desc">Bubbles that pull their spot, size, and color from arrays</p>
+          </a>
+
+          <a class="proj-card" href="https://editor.p5js.org/darshg/full/VMA8nwnj4" target="_blank" rel="noopener">
+            <span class="proj-emoji" aria-hidden="true">🌧️</span>
+            <h3 class="proj-title">Rain Lab</h3>
+            <p class="proj-desc">Falling rain where every drop tracks its own speed</p>
+          </a>
+
+          <a class="proj-card" href="https://editor.p5js.org/darshg/full/EN_CRZORo" target="_blank" rel="noopener">
+            <span class="proj-emoji" aria-hidden="true">🌀</span>
+            <h3 class="proj-title">Noise Lab</h3>
+            <p class="proj-desc">Smooth, random-looking motion that drifts across the screen</p>
+          </a>
+
+          <a class="proj-card" href="https://editor.p5js.org/darshg/full/qTQZ86HBK" target="_blank" rel="noopener">
+            <span class="proj-emoji" aria-hidden="true">🌳</span>
+            <h3 class="proj-title">Creature Lab</h3>
+            <p class="proj-desc">Trees that bend and grow so they look alive</p>
+          </a>
+
+          <a class="proj-card" href="https://editor.p5js.org/darshg/full/9jqUp8hsP" target="_blank" rel="noopener">
+            <span class="proj-emoji" aria-hidden="true">🧭</span>
+            <h3 class="proj-title">Vector Lab</h3>
+            <p class="proj-desc">Shapes that bounce off each other using 2D vectors</p>
+          </a>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ── EXTRAS (Focus Areas) ───────────────── -->
+  <section class="section section--dark" id="extras" aria-label="Focus areas">
+    <div class="wrap">
+      <h2 class="sec-title sec-title--green reveal">Extras</h2>
+      <p class="sec-lead sec-lead--dark reveal">
+        The stuff I'm into right now and want to get better at.
+      </p>
+
+      <div class="extras-grid reveal reveal-d1">
+
+        <article class="dark-card">
+          <h3 class="dark-card-title">Finance</h3>
+          <p class="dark-card-desc">
+            I day trade and run a few funded accounts, each one up over +100 P/L.
+            Most of it comes down to managing risk, sticking to my plan, and
+            staying consistent instead of forcing trades.
+          </p>
+          <ul class="dark-list">
+            <li>Day trading futures and stocks</li>
+            <li>Multiple funded accounts, each over +100 P/L</li>
+            <li>Risk management and position sizing</li>
+            <li>Reading price action and key levels</li>
+            <li>Keeping a solid risk-to-reward and win rate</li>
+          </ul>
+        </article>
+
+        <article class="dark-card">
+          <h3 class="dark-card-title">Coding</h3>
+          <p class="dark-card-desc">
+            The coding side. I like building programs that work with data and turn
+            my finance ideas into something I can actually use.
+          </p>
+          <ul class="dark-list">
+            <li>Data structures and algorithms</li>
+            <li>Writing clean, organized code</li>
+            <li>Python for working with data</li>
+            <li>Building and testing simulations</li>
+          </ul>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ── MY TRADES ──────────────────────────── -->
+  <section class="section section--dark" id="trades" aria-label="My trades">
+    <div class="wrap">
+      <h2 class="sec-title sec-title--green">My Trades</h2>
+      <p class="sec-lead sec-lead--dark">
+        A few of my recent trades. Click any one to see it full size.
+      </p>
+
+      <div class="trades-grid">
+        <a class="trade-shot" href="trades/trade1.png" target="_blank" rel="noopener">
+          <img src="trades/trade1.png" alt="Micro Gold (MGC) futures trade review" width="2773" height="1449" loading="lazy">
+        </a>
+        <a class="trade-shot" href="trades/trade2.png" target="_blank" rel="noopener">
+          <img src="trades/trade2.png" alt="Micro Gold (MGC) futures trade review" width="2560" height="1445" loading="lazy">
+        </a>
+        <a class="trade-shot" href="trades/trade3.png" target="_blank" rel="noopener">
+          <img src="trades/trade3.png" alt="Micro Gold (MGC) futures trade review" width="2574" height="1438" loading="lazy">
+        </a>
+        <a class="trade-shot" href="trades/trade4.png" target="_blank" rel="noopener">
+          <img src="trades/trade4.png" alt="Micro Gold (MGC) futures trade review" width="2572" height="1450" loading="lazy">
+        </a>
+        <a class="trade-shot" href="trades/trade5.png" target="_blank" rel="noopener">
+          <img src="trades/trade5.png" alt="Micro Gold (MGC) futures trade review" width="2545" height="1436" loading="lazy">
+        </a>
+        <a class="trade-shot" href="trades/trade6.png" target="_blank" rel="noopener">
+          <img src="trades/trade6.png" alt="Micro Gold (MGC) futures trade review" width="2570" height="1447" loading="lazy">
+        </a>
+      </div>
+
+      <div class="trades-note">
+        <p>
+          For most of my trades I use some kind of AI to help pick what to trade,
+          usually <strong>Claude</strong>, <strong>Kavout</strong>, or <strong>Gemini</strong>.
+          I know AI isn't always reliable in a market this volatile, but it works really
+          well as an analytic partner, especially for pattern recognition and backtesting.
+        </p>
+        <p>
+          I'm also building a tool that scans historical crypto price and volume data to
+          automatically spot and flag pump-and-dump manipulation. It scores each event by
+          confidence and marks it on a chart.
+        </p>
+        <p>
+          A lot of traders still haven't started using AI. I think more people should build
+          tools like this and learn algorithmic trading, which is something I'm really
+          passionate about.
+        </p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ── MEDIA / SKILLS ─────────────────────── -->
+  <section class="section section--dark section--media" id="media" aria-label="Skills and tools">
+    <div class="wrap">
+      <h2 class="sec-title sec-title--green reveal">Media</h2>
+      <p class="sec-lead sec-lead--dark reveal">
+        The tools and languages I use.
+      </p>
+
+      <div class="media-grid reveal reveal-d1">
+
+        <article class="media-card">
+          <h3 class="media-title">Languages</h3>
+          <p class="media-desc">JavaScript · HTML &amp; CSS · Python <em>(learning)</em> · SQL <em>(learning)</em></p>
+        </article>
+
+        <article class="media-card">
+          <h3 class="media-title">Libraries &amp; Tools</h3>
+          <p class="media-desc">p5.js · Bootstrap · NumPy / pandas <em>(learning)</em> · scikit-learn <em>(learning)</em></p>
+        </article>
+
+        <article class="media-card">
+          <h3 class="media-title">CS Concepts</h3>
+          <p class="media-desc">Data structures &amp; algorithms · Object-oriented design · Physics simulation</p>
+        </article>
+
+        <article class="media-card">
+          <h3 class="media-title">Animation</h3>
+          <p class="media-desc">Randomized animations · Geometry &amp; motion · Noise-based effects</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ── JAVASCRIPT ─────────────────────────── -->
+  <script>
+    'use strict';
+
+    /* Project year tabs */
+    (function () {
+      const tabs = Array.from(document.querySelectorAll('.proj-tab'));
+      if (!tabs.length) return;
+      function activate(tab) {
+        tabs.forEach(t => {
+          const on = t === tab;
+          t.classList.toggle('is-active', on);
+          t.setAttribute('aria-selected', on ? 'true' : 'false');
+          t.tabIndex = on ? 0 : -1;
+          const panel = document.getElementById(t.getAttribute('aria-controls'));
+          if (panel) { panel.classList.toggle('is-active', on); panel.hidden = !on; }
+        });
+      }
+      tabs.forEach((tab, i) => {
+        tab.addEventListener('click', () => activate(tab));
+        tab.addEventListener('keydown', e => {
+          if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+          e.preventDefault();
+          const dir = e.key === 'ArrowRight' ? 1 : -1;
+          const next = tabs[(i + dir + tabs.length) % tabs.length];
+          next.focus(); activate(next);
+        });
+      });
+    })();
+  </script>
+
+</body>
+</html>
